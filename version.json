@@ -1,1 +1,6 @@
-{"apkUrl":"https://github.com/djoreally/jobcapture-releases/releases/download/v0.7.9/job-capture.apk","notes":"Glasses live view is back, and Go Live works: the Live panel can now start and stop streams to your saved destinations through the Mux hub. Recording, uploads, and voice commands are unchanged.","versionCode":28,"versionName":"0.7.9"}
+{
+  "apkUrl": "https://github.com/djoreally/jobcapture-releases/releases/download/v0.8.0/job-capture.apk",
+  "notes": "The main-line build: glasses connect connect-first on the native DAT path, record presets in, no live preview by design. Uninstall the old version first, install this one, sign in fresh.",
+  "versionCode": 40,
+  "versionName": "0.8.0"
+}
